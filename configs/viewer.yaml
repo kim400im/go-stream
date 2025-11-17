@@ -1,0 +1,21 @@
+peer_id: ""
+room_id: "default-room"
+tracker_url: "ws://localhost:8080/ws"
+local_api_port: 3001
+
+cache:
+  dir: "./data/cache"
+  max_size: 5368709120
+
+streaming:
+  segment_duration: 5
+  qualities:
+    - "1080p"
+    - "720p"
+    - "480p"
+  output_dir: "./data/segments"
+
+p2p:
+  max_peers: 50
+  max_concurrent_downloads: 4
+  max_uploads: 10

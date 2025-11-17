@@ -1,0 +1,46 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+build/
+
+# Test binary
+*.test
+
+# Output
+*.out
+
+# Go workspace file
+go.work
+
+# Dependencies
+vendor/
+
+# Runtime data
+data/cache/*
+data/segments/*
+data/logs/*
+data/metrics/*
+
+# Keep directory structure
+!data/cache/.gitkeep
+!data/segments/.gitkeep
+!data/logs/.gitkeep
+!data/metrics/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config overrides
+*.local.yaml

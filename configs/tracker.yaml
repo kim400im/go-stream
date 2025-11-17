@@ -1,0 +1,16 @@
+server:
+  host: "0.0.0.0"
+  port: 8080
+  read_timeout: 15
+  write_timeout: 15
+
+tracker:
+  peer_timeout: 30
+  heartbeat_interval: 10
+  max_peers_per_room: 1000
+
+metrics:
+  enabled: true
+  collect_interval: 5
+  retention_days: 7
+  output_path: "./data/metrics"
